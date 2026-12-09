@@ -1,2 +1,2 @@
 # sEGMA
-GREAT
+BETTER
